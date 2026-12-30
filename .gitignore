@@ -1,0 +1,11 @@
+# Personal settings
+SnapOrbit.ini
+
+# Reference material, kept on this PC
+/spec/
+/*.png
+
+# Test output, old builds and packages
+check.txt
+SnapOrbit-previous.exe
+*.zip
